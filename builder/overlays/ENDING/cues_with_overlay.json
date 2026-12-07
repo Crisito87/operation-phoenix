@@ -1,0 +1,585 @@
+[
+ {
+  "card": "01",
+  "size": 12,
+  "lines": [
+   "STAFF"
+  ],
+  "x": 137,
+  "y": 213,
+  "w": 46,
+  "h": 19,
+  "lh": 15,
+  "start": 80,
+  "end": 152,
+  "blocks": [
+   "STAFF"
+  ],
+  "overlay": "ov_000.png"
+ },
+ {
+  "card": "02",
+  "size": 12,
+  "lines": [
+   "PROGRAMMING DIRECTOR"
+  ],
+  "x": 69,
+  "y": 213,
+  "w": 182,
+  "h": 19,
+  "lh": 15,
+  "start": 191,
+  "end": 255,
+  "blocks": [
+   "PROGRAMMING DIRECTOR"
+  ],
+  "overlay": "ov_001.png"
+ },
+ {
+  "card": "03",
+  "size": 12,
+  "lines": [
+   "SYSTEM DESIGN"
+  ],
+  "x": 44,
+  "y": 213,
+  "w": 114,
+  "h": 19,
+  "lh": 15,
+  "start": 261,
+  "end": 328,
+  "blocks": [
+   "SYSTEM DESIGN"
+  ],
+  "overlay": "ov_002.png"
+ },
+ {
+  "card": "04",
+  "size": 11,
+  "lines": [
+   "GAME FLOW PROGRAMMING"
+  ],
+  "x": 134,
+  "y": 215,
+  "w": 180,
+  "h": 17,
+  "lh": 13,
+  "start": 332,
+  "end": 365,
+  "blocks": [
+   "GAME FLOW PROGRAMMING"
+  ],
+  "overlay": "ov_003.png"
+ },
+ {
+  "card": "04",
+  "size": 11,
+  "lines": [
+   "EVENT PROGRAMMING"
+  ],
+  "x": 39,
+  "y": 215,
+  "w": 145,
+  "h": 17,
+  "lh": 13,
+  "start": 366,
+  "end": 398,
+  "blocks": [
+   "EVENT PROGRAMMING"
+  ],
+  "overlay": "ov_004.png"
+ },
+ {
+  "card": "05",
+  "size": 11,
+  "lines": [
+   "TOOL DEVELOPMENT"
+  ],
+  "x": 63,
+  "y": 215,
+  "w": 134,
+  "h": 17,
+  "lh": 13,
+  "start": 403,
+  "end": 436,
+  "blocks": [
+   "TOOL DEVELOPMENT"
+  ],
+  "overlay": "ov_005.png"
+ },
+ {
+  "card": "05",
+  "size": 11,
+  "lines": [
+   "PROGRAMMING SUPPORT"
+  ],
+  "x": 35,
+  "y": 215,
+  "w": 162,
+  "h": 17,
+  "lh": 13,
+  "start": 437,
+  "end": 470,
+  "blocks": [
+   "PROGRAMMING SUPPORT"
+  ],
+  "overlay": "ov_006.png"
+ },
+ {
+  "card": "06",
+  "size": 12,
+  "lines": [
+   "ART DIRECTOR"
+  ],
+  "x": 108,
+  "y": 213,
+  "w": 103,
+  "h": 19,
+  "lh": 15,
+  "start": 512,
+  "end": 578,
+  "blocks": [
+   "ART DIRECTOR"
+  ],
+  "overlay": "ov_007.png"
+ },
+ {
+  "card": "07",
+  "size": 11,
+  "lines": [
+   "COURSE DESIGN"
+  ],
+  "x": 107,
+  "y": 215,
+  "w": 106,
+  "h": 17,
+  "lh": 13,
+  "start": 583,
+  "end": 650,
+  "blocks": [
+   "COURSE DESIGN"
+  ],
+  "overlay": "ov_008.png"
+ },
+ {
+  "card": "08",
+  "size": 12,
+  "lines": [
+   "TRUCK DESIGN"
+  ],
+  "x": 74,
+  "y": 213,
+  "w": 105,
+  "h": 19,
+  "lh": 15,
+  "start": 654,
+  "end": 721,
+  "blocks": [
+   "TRUCK DESIGN"
+  ],
+  "overlay": "ov_009.png"
+ },
+ {
+  "card": "09",
+  "size": 12,
+  "lines": [
+   "MOVIE DESIGN"
+  ],
+  "x": 58,
+  "y": 213,
+  "w": 104,
+  "h": 19,
+  "lh": 15,
+  "start": 725,
+  "end": 792,
+  "blocks": [
+   "MOVIE DESIGN"
+  ],
+  "overlay": "ov_010.png"
+ },
+ {
+  "card": "10",
+  "size": 11,
+  "lines": [
+   "SAPPORO DEVELOPMENT CENTER"
+  ],
+  "x": 54,
+  "y": 215,
+  "w": 212,
+  "h": 17,
+  "lh": 13,
+  "start": 796,
+  "end": 842,
+  "blocks": [
+   "SAPPORO DEVELOPMENT CENTER"
+  ],
+  "overlay": "ov_011.png"
+ },
+ {
+  "card": "11",
+  "size": 11,
+  "lines": [
+   "SAPPORO DEVELOPMENT CENTER"
+  ],
+  "x": 54,
+  "y": 215,
+  "w": 212,
+  "h": 17,
+  "lh": 13,
+  "start": 843,
+  "end": 889,
+  "blocks": [
+   "SAPPORO DEVELOPMENT CENTER"
+  ],
+  "overlay": "ov_012.png"
+ },
+ {
+  "card": "12",
+  "size": 12,
+  "lines": [
+   "GAME FLOW DESIGN"
+  ],
+  "x": 163,
+  "y": 213,
+  "w": 142,
+  "h": 19,
+  "lh": 15,
+  "start": 931,
+  "end": 998,
+  "blocks": [
+   "GAME FLOW DESIGN"
+  ],
+  "overlay": "ov_013.png"
+ },
+ {
+  "card": "13",
+  "size": 12,
+  "lines": [
+   "COMPOSER"
+  ],
+  "x": 173,
+  "y": 213,
+  "w": 81,
+  "h": 19,
+  "lh": 15,
+  "start": 1040,
+  "end": 1107,
+  "blocks": [
+   "COMPOSER"
+  ],
+  "overlay": "ov_014.png"
+ },
+ {
+  "card": "14",
+  "size": 12,
+  "lines": [
+   "COURSE PLANNING"
+  ],
+  "x": 180,
+  "y": 213,
+  "w": 134,
+  "h": 19,
+  "lh": 15,
+  "start": 1149,
+  "end": 1171,
+  "blocks": [
+   "COURSE PLANNING"
+  ],
+  "overlay": "ov_015.png"
+ },
+ {
+  "card": "14",
+  "size": 12,
+  "lines": [
+   "SALES PRODUCTION"
+  ],
+  "x": 116,
+  "y": 213,
+  "w": 141,
+  "h": 19,
+  "lh": 15,
+  "start": 1172,
+  "end": 1193,
+  "blocks": [
+   "SALES PRODUCTION"
+  ],
+  "overlay": "ov_016.png"
+ },
+ {
+  "card": "14",
+  "size": 12,
+  "lines": [
+   "SUPERVISOR"
+  ],
+  "x": 85,
+  "y": 213,
+  "w": 91,
+  "h": 19,
+  "lh": 15,
+  "start": 1194,
+  "end": 1216,
+  "blocks": [
+   "SUPERVISOR"
+  ],
+  "overlay": "ov_017.png"
+ },
+ {
+  "card": "15",
+  "size": 11,
+  "lines": [
+   "PRODUCTION MANAGER - TRUCK ADVISOR"
+  ],
+  "x": 27,
+  "y": 215,
+  "w": 266,
+  "h": 17,
+  "lh": 13,
+  "start": 1220,
+  "end": 1272,
+  "blocks": [
+   "PRODUCTION MANAGER",
+   "TRUCK ADVISOR"
+  ],
+  "overlay": "ov_018.png"
+ },
+ {
+  "card": "16",
+  "size": 11,
+  "lines": [
+   "PUBLICITY - SALES - SPECIAL THANKS"
+  ],
+  "x": 41,
+  "y": 215,
+  "w": 238,
+  "h": 17,
+  "lh": 13,
+  "start": 1276,
+  "end": 1328,
+  "blocks": [
+   "PUBLICITY",
+   "SALES",
+   "SPECIAL THANKS"
+  ],
+  "overlay": "ov_019.png"
+ },
+ {
+  "card": "17",
+  "size": 12,
+  "lines": [
+   "VOICE CAST - NORTHERN DREAM"
+  ],
+  "x": 87,
+  "y": 213,
+  "w": 225,
+  "h": 19,
+  "lh": 15,
+  "start": 1333,
+  "end": 1372,
+  "blocks": [
+   "VOICE CAST",
+   "NORTHERN DREAM"
+  ],
+  "overlay": "ov_020.png"
+ },
+ {
+  "card": "18",
+  "size": 12,
+  "lines": [
+   "VOICE CAST - DANCE OF FLAMES"
+  ],
+  "x": 79,
+  "y": 213,
+  "w": 225,
+  "h": 19,
+  "lh": 15,
+  "start": 1373,
+  "end": 1417,
+  "blocks": [
+   "VOICE CAST",
+   "DANCE OF FLAMES"
+  ],
+  "overlay": "ov_021.png"
+ },
+ {
+  "card": "19",
+  "size": 12,
+  "lines": [
+   "VOICE CAST - ACROSS JAPAN"
+  ],
+  "x": 65,
+  "y": 213,
+  "w": 197,
+  "h": 19,
+  "lh": 15,
+  "start": 1418,
+  "end": 1459,
+  "blocks": [
+   "VOICE CAST",
+   "ACROSS JAPAN"
+  ],
+  "overlay": "ov_022.png"
+ },
+ {
+  "card": "20",
+  "size": 12,
+  "lines": [
+   "ENKA SINGERS - ENDING THEME"
+  ],
+  "x": 49,
+  "y": 213,
+  "w": 221,
+  "h": 19,
+  "lh": 15,
+  "start": 1464,
+  "end": 1503,
+  "blocks": [
+   "ENKA SINGERS",
+   "ENDING THEME"
+  ],
+  "overlay": "ov_023.png"
+ },
+ {
+  "card": "21",
+  "size": 12,
+  "lines": [
+   "ENKA SINGERS"
+  ],
+  "x": 114,
+  "y": 213,
+  "w": 105,
+  "h": 19,
+  "lh": 15,
+  "start": 1504,
+  "end": 1550,
+  "blocks": [
+   "ENKA SINGERS"
+  ],
+  "overlay": "ov_024.png"
+ },
+ {
+  "card": "22",
+  "size": 11,
+  "lines": [
+   "ENKA SINGERS"
+  ],
+  "x": 112,
+  "y": 215,
+  "w": 96,
+  "h": 17,
+  "lh": 13,
+  "start": 1551,
+  "end": 1592,
+  "blocks": [
+   "ENKA SINGERS"
+  ],
+  "overlay": "ov_025.png"
+ },
+ {
+  "card": "23",
+  "size": 12,
+  "lines": [
+   "SUPERVISION"
+  ],
+  "x": 163,
+  "y": 213,
+  "w": 96,
+  "h": 19,
+  "lh": 15,
+  "start": 1635,
+  "end": 1701,
+  "blocks": [
+   "SUPERVISION"
+  ],
+  "overlay": "ov_026.png"
+ },
+ {
+  "card": "24",
+  "size": 12,
+  "lines": [
+   "PARTNER COMPANIES"
+  ],
+  "x": 147,
+  "y": 213,
+  "w": 149,
+  "h": 19,
+  "lh": 15,
+  "start": 1743,
+  "end": 1783,
+  "blocks": [
+   "PARTNER COMPANIES"
+  ],
+  "overlay": "ov_027.png"
+ },
+ {
+  "card": "25",
+  "size": 12,
+  "lines": [
+   "PARTNER COMPANIES"
+  ],
+  "x": 144,
+  "y": 213,
+  "w": 149,
+  "h": 19,
+  "lh": 15,
+  "start": 1784,
+  "end": 1828,
+  "blocks": [
+   "PARTNER COMPANIES"
+  ],
+  "overlay": "ov_028.png"
+ },
+ {
+  "card": "26",
+  "size": 11,
+  "lines": [
+   "PARTNER COMPANIES"
+  ],
+  "x": 19,
+  "y": 215,
+  "w": 137,
+  "h": 17,
+  "lh": 13,
+  "start": 1829,
+  "end": 1869,
+  "blocks": [
+   "PARTNER COMPANIES"
+  ],
+  "overlay": "ov_029.png"
+ },
+ {
+  "card": "27",
+  "size": 12,
+  "lines": [
+   "DIRECTOR"
+  ],
+  "x": 123,
+  "y": 213,
+  "w": 73,
+  "h": 19,
+  "lh": 15,
+  "start": 1937,
+  "end": 2048,
+  "blocks": [
+   "DIRECTOR"
+  ],
+  "overlay": "ov_030.png"
+ },
+ {
+  "card": "28",
+  "size": 12,
+  "lines": [
+   "PRODUCED BY"
+  ],
+  "x": 174,
+  "y": 213,
+  "w": 101,
+  "h": 19,
+  "lh": 15,
+  "start": 2144,
+  "end": 2255,
+  "blocks": [
+   "PRODUCED BY"
+  ],
+  "overlay": "ov_031.png"
+ }
+]

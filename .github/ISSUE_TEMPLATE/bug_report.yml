@@ -1,0 +1,82 @@
+name: Bug report
+description: Report a translation, display or compatibility problem in Operation Phoenix 1.0
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Do not attach or link game images, ROMs or extracted game files.** Screenshots of the problem are welcome.
+  - type: input
+    id: serial
+    attributes:
+      label: Game serial
+      description: Should be SLPS-01441. Other versions are not supported.
+      placeholder: SLPS-01441
+    validations:
+      required: true
+  - type: input
+    id: patch_version
+    attributes:
+      label: Patch version
+      description: Which release did you apply?
+      placeholder: 1.0
+    validations:
+      required: true
+  - type: input
+    id: patched_hash
+    attributes:
+      label: SHA-256 of your patched Track 1
+      description: Expected for 1.0 is ec4e0b8726542d822015e6ecba95b2b0914e8d20ec970421d771cf13efc478d1 (or 7dc16206506f3af4cc27583ad8e33c3fa72b656e44e6979535fac6f1018947f8 if you applied only the core patch)
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Emulator or hardware, with version
+      description: "Tested emulators are DuckStation and PCSX-ReARMed. Include the version and your operating system, or describe the console, modchip or loader."
+      placeholder: DuckStation <version>, <OS>
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - ROAD TO GLORY - Northern Dream
+        - ROAD TO GLORY - Dance of Flames
+        - ROAD TO GLORY - Across Japan
+        - CONQUEST
+        - SHOWDOWN / BRAIN BATTLE
+        - PARTS SHOP / Paint Studio
+        - Menus / options / name entry / memory card
+        - Boot or crash
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Be specific (menu path, chapter/scene, save used, whether cheats or save states were involved).
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: What did you expect, and what happened?
+      description: For text problems, quote the exact line shown on screen.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag and drop images here. Please use the emulator's native-resolution screenshot if possible.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: My Track 1 matched the required source hashes and my patched Track 1 matches the expected hash.
+        - label: I am not attaching or linking game images or extracted game files.

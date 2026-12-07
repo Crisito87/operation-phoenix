@@ -1,0 +1,77 @@
+[
+ {
+  "id": "OPEN-STR-00",
+  "start": 62,
+  "end": 178,
+  "size": 15,
+  "lines": [
+   "A Human Corporation Production"
+  ],
+  "w": 284,
+  "lh": 18,
+  "x": 18,
+  "y": 206,
+  "h": 22,
+  "overlay": "ov_000.png"
+ },
+ {
+  "id": "OPEN-STR-01",
+  "start": 735,
+  "end": 770,
+  "size": 15,
+  "lines": [
+   "On the road, companionship;"
+  ],
+  "w": 250,
+  "lh": 18,
+  "x": 35,
+  "y": 206,
+  "h": 22,
+  "overlay": "ov_001.png"
+ },
+ {
+  "id": "OPEN-STR-02",
+  "start": 773,
+  "end": 799,
+  "size": 15,
+  "lines": [
+   "in life, kindness."
+  ],
+  "w": 145,
+  "lh": 18,
+  "x": 87,
+  "y": 206,
+  "h": 22,
+  "overlay": "ov_002.png"
+ },
+ {
+  "id": "OPEN-STR-03",
+  "start": 802,
+  "end": 831,
+  "size": 15,
+  "lines": [
+   "Across Japan,"
+  ],
+  "w": 119,
+  "lh": 18,
+  "x": 100,
+  "y": 206,
+  "h": 22,
+  "overlay": "ov_003.png"
+ },
+ {
+  "id": "OPEN-STR-04",
+  "start": 834,
+  "end": 866,
+  "size": 15,
+  "lines": [
+   "a solo journey."
+  ],
+  "w": 128,
+  "lh": 18,
+  "x": 96,
+  "y": 206,
+  "h": 22,
+  "overlay": "ov_004.png"
+ }
+]
