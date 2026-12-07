@@ -13,9 +13,8 @@ The download contains only patch data, our own caption images and scripts, and d
 <tr><td width="50%" align="center"><img src="images/conquest-route.png" alt="Conquest" width="100%"><br><sub>Conquest</sub></td><td width="50%" align="center"><img src="images/racing.png" alt="Racing" width="100%"><br><sub>Racing</sub></td></tr>
 </table>
 
-## Videos
-A translation showcase and a no-commentary gameplay video will be linked here.
-<!-- add the YouTube links here -->
+## Gameplay video
+[**Watch on YouTube: Operation Phoenix 1.0 English gameplay, no commentary**](https://youtu.be/hr3cepgvkdk) (about 26 minutes; scripted controller input, tool-assisted racing).
 
 ## Status at a glance
 | | |
