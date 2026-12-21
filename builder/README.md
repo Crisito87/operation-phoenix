@@ -1,5 +1,7 @@
 # Operation Phoenix 1.0: building the English disc image
 
+[English installation](../INSTALL.md) | [Instalação em português](../pt-BR/INSTALL.md)
+
 This folder turns **your own** Japanese disc image of *Bakusou Dekotora Densetsu: Otoko Ippiki Yume Kaidou* (SLPS-01441) into the complete English 1.0 image in one step:
 
 1. it checks that your Track 1 is the known Redump dump,
@@ -33,17 +35,17 @@ It takes a few minutes (about 3 minutes on the test machine; slower computers ta
 | File | SHA-256 |
 |---|---|
 | Track 1 | `ec4e0b8726542d822015e6ecba95b2b0914e8d20ec970421d771cf13efc478d1` |
-| Track 2 / 3 | unchanged from your disc (`e99372e6…c7ad`, `22375bc5…d369`) |
+| Track 2 / 3 | unchanged from your disc (`e99372e6727722fc008c66c3fe2de693a8197d9a7ffb7636b30c3270c778c7ad`, `22375bc58b670e393946a575de2e2164047ac78378e718eeedb6bd061543d369`) |
 
 ## If something goes wrong
 * `Track 1 is not the original Redump dump`: your image is a different dump or already modified. Only the Redump dump is supported.
 * `Java was not found` / `Python packages missing`: install the requirement shown.
 * `jPSXdec failed`: see `build_log.txt` in the output folder.
-* `NOT VERIFIED`: the image was built but differs from the published one (usually another jPSXdec version). It may still play; please report it with `build_log.txt`.
+* `NOT VERIFIED`: the image was built but differs from the published one (usually another jPSXdec version). It may still play; please report it with a copy of `build_log.txt` after removing personal paths.
 * Your input files are only read, never changed. A stopped or failed run never leaves a finished-looking image; delete the output folder and run again.
 
 ## Already patched the core yourself?
-If you applied the core `.bps` with a patcher (Floating IPS, RomPatcher.js), point the builder at that `.cue`: it recognises the core-patched Track 1 (SHA-256 `7dc16206…947f8`) and only adds the films. Without this step the game is fully English except the two films, which stay Japanese.
+If you applied the core `.bps` with a patcher (Floating IPS, RomPatcher.js), point the builder at that `.cue`: it recognises the core-patched Track 1 (SHA-256 `7dc16206506f3af4cc27583ad8e33c3fa72b656e44e6979535fac6f1018947f8`) and only adds the films. Without this step the game is fully English except the two films, which stay Japanese.
 
 ## Contents
 `phoenix_build.py` (the builder), `Bakusou Dekotora - Operation Phoenix (core).bps` (core patch), `overlays/OPENING|ENDING/` (our caption images and `cues_with_overlay.json` timings), launchers, `requirements.txt`.

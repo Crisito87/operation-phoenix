@@ -1,5 +1,7 @@
 ## Operation Phoenix 1.0
 
+**English** | [Português Brasileiro](pt-BR/RELEASE_NOTES.md) · [Home](README.md) · [Download English 1.0](https://github.com/Crisito87/operation-phoenix/releases/download/v1.0.0/Operation_Phoenix_English_1.0.zip)
+
 Unofficial, non-commercial English fan-translation patch for **Bakusō Dekotora Densetsu: Otoko Ippiki Yume Kaidō** (爆走デコトラ伝説 男一匹夢街道), PlayStation, Japan, serial **SLPS-01441**.
 Patch data and tools only: you need your own Redump-style 3-track image of the game. No game data, footage or audio is included.
 
@@ -9,8 +11,11 @@ Patch data and tools only: you need your own Redump-style 3-track image of the g
 * The English text and graphics are unchanged since the last internal beta (R3.1-beta).
 
 ### Download
+
+[English release](https://github.com/Crisito87/operation-phoenix/releases/tag/v1.0.0) · [Download the English ZIP](https://github.com/Crisito87/operation-phoenix/releases/download/v1.0.0/Operation_Phoenix_English_1.0.zip)
+
 `Operation_Phoenix_English_1.0.zip` contains the builder (`builder/phoenix_build.py` and launchers), the core `.bps`, our caption images and timings, and the documentation. It contains no game data from the films, no audio and no disc image.
-Unzip it, read `INSTALL.md`, and run the launcher in `builder/`. To skip the films, apply `builder/Bakusou Dekotora - Operation Phoenix (core).bps` with any BPS patcher.
+Unzip it, read [INSTALL.md](INSTALL.md), and run the launcher in `builder/`. To skip the films, apply `builder/Bakusou Dekotora - Operation Phoenix (core).bps` with any BPS patcher.
 
 ### Checksums (Track 1, 560900256 bytes)
 | | CRC32 | SHA-256 |
@@ -18,6 +23,7 @@ Unzip it, read `INSTALL.md`, and run the launcher in `builder/`. To skip the fil
 | Source (Redump) | `391f40e1` | `b5949b69407bace7c7007151847eec2cd8d94a89d0d8813a284ce2e748079c69` |
 | Core patch only | `99cbf33e` | `7dc16206506f3af4cc27583ad8e33c3fa72b656e44e6979535fac6f1018947f8` |
 | **Complete 1.0** | `bbf742a4` | `ec4e0b8726542d822015e6ecba95b2b0914e8d20ec970421d771cf13efc478d1` |
+
 Core `.bps`: 1240011 bytes, SHA-256 `8864f4adf45dc4bd6951f2688a9906c2ceaf6c7ff2a982abf5146f4b95fa8950`. Tracks 2 and 3 are used unchanged.
 
 ### Requirements for the builder
@@ -34,7 +40,7 @@ Tested on Linux. Windows and macOS launchers are included, but these platforms h
 **Cris** led the project and directed the localization. Translation, reverse engineering, implementation and automated QA were AI-assisted, mainly by **Claude (Anthropic)**; **Íris (ChatGPT / OpenAI)** supported planning, localization strategy and QA coordination, and OpenAI models took part in earlier editorial review. **The text has not been reviewed by a human Japanese translator.** Neither Anthropic nor OpenAI endorses this project.
 
 ### Licence
-MIT for our scripts and tools; CC BY-NC 4.0 for our documentation and localization contributions, only as far as we hold the rights. The game and third-party software are excluded. See `LICENSES.md`.
+MIT for our scripts and tools; CC BY-NC 4.0 for our documentation and localization contributions, only as far as we hold the rights. The game and third-party software are excluded. See [LICENSES.md](LICENSES.md).
 
 ### Reporting bugs
-Open an issue: `https://github.com/Crisito87/operation-phoenix/issues` (use the "Bug report" form). Known limitations: `KNOWN_ISSUES.md`.
+Open an issue: [GitHub Issues](https://github.com/Crisito87/operation-phoenix/issues/new?template=bug_report.yml) (use the "Bug report" form). Known limitations: [KNOWN_ISSUES.md](KNOWN_ISSUES.md).

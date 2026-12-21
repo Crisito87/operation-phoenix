@@ -1,0 +1,81 @@
+name: Relatar erro (Português Brasileiro)
+description: Informe um problema de tradução, imagem, instalação ou compatibilidade.
+title: "[PT-BR] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Inclua uma captura do problema se puder. **Não envie arquivos do jogo, BIOS, cartões de memória ou estados de emulador.** Remova dados pessoais de mensagens de erro.
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edição
+      options:
+        - Português Brasileiro 1.0
+        - Inglês 1.0
+    validations:
+      required: true
+  - type: input
+    id: serial
+    attributes:
+      label: Código do disco
+      placeholder: SLPS-01441
+    validations:
+      required: true
+  - type: input
+    id: patched_hash
+    attributes:
+      label: SHA-256 da faixa 1 após a instalação
+      description: A versão completa em português tem SHA-256 1f7110b4b7a87d468fbd465091557ff27c377a832f0029302519ca921f38de6f. Se a instalação falhou, informe em que etapa.
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Sistema, emulador ou aparelho e versão
+      description: Para erros de instalação, inclua as versões de Python, Java e jPSXdec.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Onde aconteceu?
+      options:
+        - Instalação ou inicialização
+        - Rumo à Glória
+        - Conquista
+        - Guerra pelo Topo
+        - Duelo de IA
+        - Loja ou pintura
+        - Menus ou cartão de memória
+        - Filmes ou créditos
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Como reproduzir o erro?
+      description: Informe o capítulo, o caminhão, as opções escolhidas e se usou códigos ou estados salvos.
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: O que esperava e o que aconteceu?
+      description: Se for um problema de texto, transcreva a frase como aparece no jogo.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Capturas de tela
+      description: Prefira a resolução original do jogo.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Privacidade
+      options:
+        - label: Não incluí arquivos do jogo, BIOS ou gravações pessoais.
+          required: true

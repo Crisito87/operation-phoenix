@@ -1,4 +1,4 @@
-name: Bug report
+name: Bug report (English)
 description: Report a translation, display or compatibility problem in Operation Phoenix 1.0
 title: "[Bug] "
 labels: ["bug"]
@@ -6,7 +6,17 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting. **Do not attach or link game images, ROMs or extracted game files.** Screenshots of the problem are welcome.
+        Thanks for reporting. **Do not attach or link disc images, ROMs, BIOS files, saves or extracted game files.** Screenshots of the problem are welcome.
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options:
+        - English 1.0 (complete)
+        - English 1.0 (core only)
+        - Brazilian Portuguese 1.0
+    validations:
+      required: true
   - type: input
     id: serial
     attributes:
@@ -20,14 +30,14 @@ body:
     attributes:
       label: Patch version
       description: Which release did you apply?
-      placeholder: 1.0
+      placeholder: "1.0"
     validations:
       required: true
   - type: input
     id: patched_hash
     attributes:
       label: SHA-256 of your patched Track 1
-      description: Expected for 1.0 is ec4e0b8726542d822015e6ecba95b2b0914e8d20ec970421d771cf13efc478d1 (or 7dc16206506f3af4cc27583ad8e33c3fa72b656e44e6979535fac6f1018947f8 if you applied only the core patch)
+      description: Expected for English 1.0 is ec4e0b8726542d822015e6ecba95b2b0914e8d20ec970421d771cf13efc478d1 (or 7dc16206506f3af4cc27583ad8e33c3fa72b656e44e6979535fac6f1018947f8 if you applied only the core patch). Brazilian Portuguese 1.0 uses 1f7110b4b7a87d468fbd465091557ff27c377a832f0029302519ca921f38de6f.
     validations:
       required: true
   - type: input

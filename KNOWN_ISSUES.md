@@ -1,5 +1,7 @@
 # Known issues and limitations: Operation Phoenix 1.0
 
+**English** | [Português Brasileiro](pt-BR/KNOWN_ISSUES.md) · [Home](README.md) · [Download English 1.0](https://github.com/Crisito87/operation-phoenix/releases/download/v1.0.0/Operation_Phoenix_English_1.0.zip)
+
 ## Films
 1. **The films are localized, not re-recorded.** The opening film has English captions. The ending film shows an English role label (STAFF, PROGRAMMING DIRECTOR, ... PRODUCED BY) under each of its 28 credit cards. The Japanese names on those cards are unchanged and not romanized. The sung ending theme is not translated. Voices and music are the original audio, unmodified.
 2. The captioned frames are re-encoded by the builder on your computer from your own disc. The rest of each film is the original encoding. If you use only the core patch, the films stay exactly as in the Japanese game.
@@ -27,3 +29,7 @@
 
 ## Translation
 16. The translation was produced largely with AI assistance (Anthropic's Claude models and OpenAI models) under the direction of the project lead. It has not been reviewed by a human Japanese translator. Reports of mistranslations are welcome.
+
+## RetroAchievements
+
+The local RetroAchievements identifier `49717dec637764f1458491b932cbc439` matches the Japanese original. Live recognition and achievement unlocks were not tested.

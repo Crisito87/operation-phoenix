@@ -1,7 +1,11 @@
 # Credits and acknowledgments
 
+**English** | [Português Brasileiro](pt-BR/CREDITS.md) · [Home](README.md) · [Download English 1.0](https://github.com/Crisito87/operation-phoenix/releases/download/v1.0.0/Operation_Phoenix_English_1.0.zip)
+
+This page credits English 1.0. See [Brazilian Portuguese credits](pt-BR/CREDITS.md) for the work on that edition.
+
 ## Human leadership
-- **Cris** — Project Lead & Localization Director
+- **Cris** — Project Lead & Localization Director. Cris also playtested and approved the English release.
 
 ## AI-assisted contributions
 - **Íris (ChatGPT / OpenAI)** — Project Planning, Localization Strategy & QA Coordination

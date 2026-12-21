@@ -1,52 +1,103 @@
-# Operation Phoenix — English patch for *Bakusō Dekotora Densetsu: Otoko Ippiki Yume Kaidō* (PS1)
+<a name="operation-phoenix--english-patch-for-bakusō-dekotora-densetsu-otoko-ippiki-yume-kaidō-ps1"></a>
 
-[**Download 1.0**](https://github.com/Crisito87/operation-phoenix/releases/tag/v1.0.0) · [Report a bug](https://github.com/Crisito87/operation-phoenix/issues) · [Install](INSTALL.md) · [FAQ](FAQ.md) · [Known issues](KNOWN_ISSUES.md)
+# Operation Phoenix
+*Bakusou Dekotora Densetsu: Otoko Ippiki Yume Kaidou* · PlayStation · Japan, 1998
 
-An unofficial, non-commercial fan translation of the 1998 PlayStation game *爆走デコトラ伝説 男一匹夢街道* (serial **SLPS-01441**, developed and published by Human Entertainment).
-The download contains only patch data, our own caption images and scripts, and documentation: **no game, disc image, film footage, audio or extracted game data**. You need your own Redump-style 3-track image.
+**English** | [**Português Brasileiro**](pt-BR/README.md)
+
+[**Download**](#download) · [Report a bug](https://github.com/Crisito87/operation-phoenix/issues/new/choose) · [Install](#installation) · [FAQ](FAQ.md) · [Known issues](KNOWN_ISSUES.md)
+
+| Edition | Download | Installation |
+|---|---|---|
+| English 1.0 | [English ZIP](https://github.com/Crisito87/operation-phoenix/releases/download/v1.0.0/Operation_Phoenix_English_1.0.zip) | [English guide](INSTALL.md) |
+| Português Brasileiro 1.0 | [ZIP em português](https://github.com/Crisito87/operation-phoenix/releases/download/ptbr-v1.0.0/Operation_Phoenix_PT-BR_1.0.zip) | [Guia em português](pt-BR/INSTALL.md) |
+
+Drive Japan’s highways, take on delivery jobs and turn a stock truck into a rolling work of art. In Human Entertainment’s *爆走デコトラ伝説 男一匹夢街道*, a trip to a café can set a whole story in motion.
+
+Operation Phoenix brings the game to English and Brazilian Portuguese. Both translations start from **your own Japanese disc (SLPS-01441)**. Choose one patch per copy. The downloads contain tools, patch data, subtitle artwork and documentation.
 
 ## Screenshots
+
 <table>
-<tr><td width="50%" align="center"><img src="images/race-art-truck.png" alt="Race intro" width="100%"><br><sub>Race intro</sub></td><td width="50%" align="center"><img src="images/main-menu.png" alt="Main menu" width="100%"><br><sub>Main menu</sub></td></tr>
-<tr><td width="50%" align="center"><img src="images/story-dialogue.png" alt="Story dialogue" width="100%"><br><sub>Story dialogue</sub></td><td width="50%" align="center"><img src="images/story-choice.png" alt="Story choices" width="100%"><br><sub>Story choices</sub></td></tr>
-<tr><td width="50%" align="center"><img src="images/parts-shop.png" alt="Parts Shop" width="100%"><br><sub>Parts Shop</sub></td><td width="50%" align="center"><img src="images/paint-art.png" alt="Truck paint art" width="100%"><br><sub>Truck paint art</sub></td></tr>
-<tr><td width="50%" align="center"><img src="images/conquest-route.png" alt="Conquest" width="100%"><br><sub>Conquest</sub></td><td width="50%" align="center"><img src="images/racing.png" alt="Racing" width="100%"><br><sub>Racing</sub></td></tr>
+<tr><th width="50%">English 1.0</th><th width="50%">Português Brasileiro 1.0</th></tr>
+<tr><td width="50%" align="center"><img src="images/main-menu.png" alt="English main menu with Conquest selected" width="100%"><br><sub>Main menu</sub></td><td width="50%" align="center"><img src="images/pt-BR/menu.png" alt="Conquista em destaque no menu em português" width="100%"><br><sub>Menu principal</sub></td></tr>
+<tr><td width="50%" align="center"><img src="images/story-dialogue.png" alt="Bunjiro and Kinta discuss lunch at the café" width="100%"><br><sub>Northern Dream</sub></td><td width="50%" align="center"><img src="images/pt-BR/historia.png" alt="Conversa de Bunjiro com a mulher no café" width="100%"><br><sub>Sonho do Norte</sub></td></tr>
+<tr><td width="50%" align="center"><img src="images/parts-shop.png" alt="The shopkeeper shows the front bumper options" width="100%"><br><sub>Parts Shop</sub></td><td width="50%" align="center"><img src="images/pt-BR/loja.png" alt="O chefe mostra uma opção de deck dianteiro" width="100%"><br><sub>Loja de peças</sub></td></tr>
+<tr><td width="50%" align="center"><img src="images/racing.png" alt="Chase camera behind a painted truck on the highway" width="100%"><br><sub>On the highway</sub></td><td width="50%" align="center"><img src="images/pt-BR/rodovia.png" alt="Caminhão na rodovia com o tempo restante da rodada" width="100%"><br><sub>Na estrada</sub></td></tr>
 </table>
 
-## Gameplay video
-[**Watch on YouTube: Operation Phoenix 1.0 English gameplay, no commentary**](https://youtu.be/hr3cepgvkdk) (about 26 minutes; scripted controller input, tool-assisted racing).
+[More Brazilian Portuguese screenshots](pt-BR/README.md#capturas-de-tela) · [Project story at Games & Cigarettes](https://gamesandcigarettes.com/en/2026/12/06/operation-phoenix-english-translation/)
+
+<details>
+<summary>More English screenshots</summary>
+
+<table>
+<tr><td width="50%" align="center"><img src="images/race-art-truck.png" alt="A truck decorated with a wave mural enters the race" width="100%"><br><sub>Race intro</sub></td><td width="50%" align="center"><img src="images/story-choice.png" alt="Road to Glory prompts the driver to choose between two jobs" width="100%"><br><sub>Story choices</sub></td></tr>
+<tr><td width="50%" align="center"><img src="images/paint-art.png" alt="A painted side panel on display in the Parts Shop" width="100%"><br><sub>Truck paint art</sub></td><td width="50%" align="center"><img src="images/conquest-route.png" alt="Wataru on the Japanese route selection map" width="100%"><br><sub>Conquest</sub></td></tr>
+</table>
+</details>
+
+<a name="gameplay-video"></a>
+
+## Gameplay videos
+
+### English 1.0
+
+[Watch the English showcase on YouTube](https://youtu.be/hr3cepgvkdk) · About 26 minutes, no commentary. The recording uses scripted controller inputs and tool-assisted racing.
+
+### Português Brasileiro 1.0
+
+[Watch the Portuguese showcase on YouTube](https://youtu.be/7PHh7bmfU5M) · 14 minutes, 1080p60, full 4:3 picture and original audio. Edited sessions include scripted inputs, an earned save and a duel between two AI drivers. [12 chapter timestamps](pt-BR/RELEASE_NOTES.md#capítulos).
 
 ## Status at a glance
-| | |
-|---|---|
-| Translated | Three ROAD TO GLORY campaigns, CONQUEST, SHOWDOWN, BRAIN BATTLE, PARTS SHOP, menus, HUD, results, options, name entry, memory-card screens, in-game staff credits |
-| Films | OPENING: English captions. ENDING: an English role label under each of the 28 credit cards; the names stay in Japanese. Voices, music and the sung ending theme are original and untranslated |
-| Not translated | Painted truck artwork, headboard plaques, a few native vehicle names, the name-entry kana/kanji grids |
-| Executable | `SLPS_014.41` unchanged (same RetroAchievements identification hash as the Japanese disc); five overlay bytes adjust label layout |
-| Tested | DuckStation (all three campaigns and the CONQUEST finale to their endings, assisted by cheat codes for races) and RetroArch + PCSX-ReARMed (films, saves, CONQUEST finale). The project lead also played the release build and approved it. Not every branch was seen; see [KNOWN_ISSUES.md](KNOWN_ISSUES.md) |
-| Not tested | Real hardware, other emulators, saves from the Japanese release or other builds; the builder on Windows or macOS |
-| Across Japan | Unlocks after winning a race in CONQUEST's final region (same as the original game) |
+
+| | English 1.0 | Português Brasileiro 1.0 |
+|---|---|---|
+| Game | Three Road to Glory stories, Conquest, Showdown, Brain Battle, shop, menus, HUD, results, saves and credits | Three Rumo à Glória stories, Conquista, Guerra pelo Topo, Duelo de IA, shop, menus, HUD, results, saves and credits |
+| Films | Opening captions and role labels on 28 ending cards. Staff names stay in Japanese. | Portuguese opening and ending captions. Original names and branding remain. |
+| Retained | Painted art, headboards, some vehicle names and Japanese character grids | Four truck names, two driver names with uncertain readings and Japanese artwork |
+| Preservation | Original audio and executable. Five overlay bytes adjust labels. | Original audio, executable and overlay code. Remapped scrolling credits. |
+| Tested | Cris played and approved the build. Assisted runs reached all three campaign endings and the Conquest finale in emulator testing. | Cris playtested the translation. The final speed badges were checked in both emulators. |
+| Limits | [Unseen branches, display details and save limits](KNOWN_ISSUES.md) | [Branch coverage, photo contrast and save limits](pt-BR/KNOWN_ISSUES.md) |
+
+Both editions were tested in DuckStation and PCSX-ReARMed. Neither has physical PlayStation or MiSTer validation. The RetroAchievements identification hash matches the Japanese disc in both editions. Online recognition and achievement unlocks remain untested.
 
 ## Download
-**[Operation_Phoenix_English_1.0.zip](https://github.com/Crisito87/operation-phoenix/releases/download/v1.0.0/Operation_Phoenix_English_1.0.zip)** (patch and builder; you supply your own disc image). [Release notes and checksum](https://github.com/Crisito87/operation-phoenix/releases/tag/v1.0.0).
 
-## Two ways to install
-1. **Complete (recommended): one-step builder.** Download `Operation_Phoenix_English_1.0.zip`, install Python 3 (with numpy and Pillow), Java, and jPSXdec from its author. Run the builder in the ZIP's `builder` folder and point it at your Japanese `.cue`. A few minutes later you have the complete English image, films included, checked against the published checksum. See [INSTALL.md](INSTALL.md#a-complete-build).
-2. **Core patch only.** Apply `builder/Bakusou Dekotora - Operation Phoenix (core).bps` (same ZIP) to Track 1 with any BPS patcher (Floating IPS, RomPatcher.js). Everything is in English except the two films, which stay Japanese. You can add the films later with the builder.
+- **[English 1.0 ZIP](https://github.com/Crisito87/operation-phoenix/releases/download/v1.0.0/Operation_Phoenix_English_1.0.zip)** · [Release and checksum](https://github.com/Crisito87/operation-phoenix/releases/tag/v1.0.0) · [Romhack Plaza English listing](https://www.romhackplaza.org/translations/bakusou-dekotora-densetsu-operation-phoenix-english-translation-playstation)
+- **[Português Brasileiro 1.0 ZIP](https://github.com/Crisito87/operation-phoenix/releases/download/ptbr-v1.0.0/Operation_Phoenix_PT-BR_1.0.zip)** · [Release and checksum](https://github.com/Crisito87/operation-phoenix/releases/tag/ptbr-v1.0.0)
 
-| | SHA-256 of Track 1 |
-|---|---|
-| Your Japanese source (Redump) | `b5949b69407bace7c7007151847eec2cd8d94a89d0d8813a284ce2e748079c69` (CRC32 `391f40e1`) |
-| Core patch only | `7dc16206506f3af4cc27583ad8e33c3fa72b656e44e6979535fac6f1018947f8` (CRC32 `99cbf33e`) |
-| **Complete 1.0** | `ec4e0b8726542d822015e6ecba95b2b0914e8d20ec970421d771cf13efc478d1` (CRC32 `bbf742a4`) |
+Select the named release ZIP. GitHub’s automatic source archives contain the repository, including the English builder.
+
+<a name="two-ways-to-install"></a>
+
+## Installation
+
+Use the Japanese Redump three-track layout, one CUE and three BINs. Match the original Track 1 SHA-256 before patching.
+
+`b5949b69407bace7c7007151847eec2cd8d94a89d0d8813a284ce2e748079c69`
+
+**English.** Follow the [complete build guide](INSTALL.md#a-complete-build) for both films, or the [core-only instructions](INSTALL.md#b-core-patch-only-any-bps-patcher) for Japanese films. [English verification hashes](INSTALL.md) cover both results.
+
+**Brazilian Portuguese.** Use the builder in the [Portuguese ZIP](https://github.com/Crisito87/operation-phoenix/releases/download/ptbr-v1.0.0/Operation_Phoenix_PT-BR_1.0.zip) with the intact Japanese tracks. The [Portuguese guide and hashes](pt-BR/INSTALL.md) cover the complete installation.
+
+Open the new CUE and keep its BINs together. Back up memory cards before loading a save.
 
 ## AI assistance
-**Cris** led the project and directed the localization. Translation, reverse engineering, implementation and automated QA were AI-assisted, mainly by **Claude (Anthropic)**; **Íris (ChatGPT / OpenAI)** supported planning, localization strategy and QA coordination, and OpenAI models took part in earlier editorial review. **The text has not been reviewed by a human Japanese translator.** Neither Anthropic nor OpenAI endorses this project. See [CREDITS.md](CREDITS.md).
+
+**Cris** directed localization, made editorial decisions and playtested the project. Both editions used extensive AI assistance. **Íris (ChatGPT / OpenAI)** supported planning, strategy and QA coordination. **Claude (Anthropic)** assisted with translation, reverse engineering, implementation and automated checks. OpenAI models also assisted earlier editorial review.
+
+Brazilian Portuguese was translated directly from Japanese, with English as a secondary reference. **OpenAI Codex** contributed engineering, integration, graphical localization, emulator checks and release preparation for the Brazilian edition. Neither script has had a complete independent review by a human Japanese translator.
 
 ## Credits and licence
-See [CREDITS.md](CREDITS.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Licensing of our own contributions: [LICENSES.md](LICENSES.md).
+
+- English · [Credits](CREDITS.md) · [Licences](LICENSES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Changelog](CHANGELOG.md) · [Release notes](RELEASE_NOTES.md)
+- Português Brasileiro · [Créditos](pt-BR/CREDITS.md) · [Licenças](pt-BR/LICENSES.md) · [Avisos](pt-BR/THIRD_PARTY_NOTICES.md) · [Histórico](pt-BR/CHANGELOG.md) · [Notas](pt-BR/RELEASE_NOTES.md)
 
 ## Bug reports
-Use [GitHub Issues](https://github.com/Crisito87/operation-phoenix/issues) with the bug-report form (game serial, patch version, Track 1 SHA-256, emulator/hardware, steps, screenshots). **Never attach game images, films or extracted game files.**
 
-*This project is not affiliated with or endorsed by Human Entertainment or any rights holder.*
+[English form](https://github.com/Crisito87/operation-phoenix/issues/new?template=bug_report.yml) · [Formulário em português](https://github.com/Crisito87/operation-phoenix/issues/new?template=erro_pt_br.yml) · [Existing issues](https://github.com/Crisito87/operation-phoenix/issues)
+
+Include the edition, version, Track 1 SHA-256, platform and steps to reproduce. Screenshots help. Keep disc images, extracted files, BIOS files and saves private.
+
+*Operation Phoenix is an unofficial, non-commercial fan translation. Human Entertainment, the original rights holders, OpenAI and Anthropic do not sponsor or endorse it.*

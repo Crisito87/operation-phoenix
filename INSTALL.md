@@ -1,10 +1,19 @@
 # Installing Operation Phoenix 1.0
 
+**English** | [Português Brasileiro](pt-BR/INSTALL.md) · [Home](README.md) · [Download English 1.0](https://github.com/Crisito87/operation-phoenix/releases/download/v1.0.0/Operation_Phoenix_English_1.0.zip)
+
 You need your own **Redump-style 3-track image** (`.cue` + 3 `.bin`) of *Bakusō Dekotora Densetsu* (SLPS-01441). Your files are only read, never changed.
 
 Check your Track 1 first (any hash tool: `sha256sum`, `certutil -hashfile "file" SHA256` on Windows, 7-Zip → CRC SHA):
 size 560900256 bytes, CRC32 `391f40e1`, SHA-256 `b5949b69407bace7c7007151847eec2cd8d94a89d0d8813a284ce2e748079c69`.
 A different dump, revision or format (single `.bin`, `.iso`, `.chd`, `.pbp`) will not work.
+
+Use the Japanese retail disc (Japan, NTSC-J, SLPS-01441). Match the exact pressing by the hashes below. Start from the Japanese files for each language. The launchers and optional core-only method on this page apply to English.
+
+| Original audio | Bytes | SHA-256, unchanged in the output |
+|---|---:|---|
+| Track 2 | 42846384 | `e99372e6727722fc008c66c3fe2de693a8197d9a7ffb7636b30c3270c778c7ad` |
+| Track 3 | 52148544 | `22375bc58b670e393946a575de2e2164047ac78378e718eeedb6bd061543d369` |
 
 ## A. Complete build
 Result: the full English game **including the two films**, in a new folder, verified against the published checksum.
@@ -14,7 +23,7 @@ Result: the full English game **including the two films**, in a new folder, veri
 |---|---|
 | **Python 3.8+** | python.org (Windows: tick "Add python.exe to PATH"). Then install the two packages: `python3 -m pip install numpy pillow` (Windows: `py -m pip install numpy pillow`) |
 | **Java 8+** | e.g. Eclipse Temurin (adoptium.net) |
-| **jPSXdec 2.1 beta (rev4378)** | from its author: github.com/m35/jpsxdec/releases → `jpsxdec_v2.1-beta.zip`, unzip it anywhere. jPSXdec is a separate program by Michael Sabin under its own non-commercial licence; it is not included here. Tested `jpsxdec.jar` SHA-256 `a7f3202f0982eb953fcd3c7eaa6ce28754ab929237f4e2bba49d163f3491c6a2` |
+| **jPSXdec 2.1 beta (rev4378)** | from its author: [jPSXdec releases](https://github.com/m35/jpsxdec/releases) → `jpsxdec_v2.1-beta.zip`, unzip it anywhere. jPSXdec is a separate program by Michael Sabin under its own non-commercial licence; it is not included here. Tested `jpsxdec.jar` SHA-256 `a7f3202f0982eb953fcd3c7eaa6ce28754ab929237f4e2bba49d163f3491c6a2` |
 | about 2 GB free disk space | |
 
 ### Run

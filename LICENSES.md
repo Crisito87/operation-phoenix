@@ -1,5 +1,7 @@
 # Licensing
 
+**English** | [Português Brasileiro](pt-BR/LICENSES.md) · [Home](README.md) · [Download English 1.0](https://github.com/Crisito87/operation-phoenix/releases/download/v1.0.0/Operation_Phoenix_English_1.0.zip)
+
 This project does **not** have one blanket licence. The licences below cover only our own original contributions, and only to the extent that we hold the applicable rights. They grant nothing over anyone else's material.
 
 ## Scripts and tools: MIT
