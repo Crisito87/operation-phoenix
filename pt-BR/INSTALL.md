@@ -2,7 +2,9 @@
 
 [English](../INSTALL.md) | **Português Brasileiro** · [Início](README.md) · [Baixar 1.0](https://github.com/Crisito87/operation-phoenix/releases/download/ptbr-v1.0.0/Operation_Phoenix_PT-BR_1.0.zip)
 
-Baixe [Operation_Phoenix_PT-BR_1.0.zip](https://github.com/Crisito87/operation-phoenix/releases/download/ptbr-v1.0.0/Operation_Phoenix_PT-BR_1.0.zip) na [página da edição brasileira](https://github.com/Crisito87/operation-phoenix/releases/tag/ptbr-v1.0.0). O arquivo tem 940.354 bytes. Confira o SHA-256 antes de extrair.
+Escolha o ZIP com montador ou a [aplicação manual com xdelta3](#alternativa-manual-com-xdelta3).
+
+Para usar o montador, baixe [Operation_Phoenix_PT-BR_1.0.zip](https://github.com/Crisito87/operation-phoenix/releases/download/ptbr-v1.0.0/Operation_Phoenix_PT-BR_1.0.zip) na [página da edição brasileira](https://github.com/Crisito87/operation-phoenix/releases/tag/ptbr-v1.0.0). O arquivo tem 940.354 bytes. Confira o SHA-256 antes de extrair.
 
 `4caa5a7bbd0f2560a876e83060e6d2c78de2dd8a9db3afe2dfeab81190a94f86`
 
@@ -19,6 +21,26 @@ Use uma cópia própria e sem modificações de **Bakusou Dekotora Densetsu - Ot
 O SHA-1 da faixa 1 japonesa é `5fa36591679dcb1efff4fcfdaaf43d5c0f19f2b2`.
 
 O CUE original começa a faixa 1 em `00:00:00`. As faixas 2 e 3 têm `INDEX 00` em `00:00:00` e `INDEX 01` em `00:03:42` e `00:03:70`, respectivamente.
+
+## Alternativa manual com xdelta3
+
+Baixe [`Operation_Phoenix_PTBR_1.0_Track01.xdelta`](https://github.com/Crisito87/operation-phoenix/releases/download/ptbr-v1.0.0/Operation_Phoenix_PTBR_1.0_Track01.xdelta) (27.167.229 bytes). Confira o SHA-256 do patch:
+
+`8ae416a4df9b46ee6f335ebfcbcf78a6fe1a67d48505b62394d818aef8e91bef`
+
+1. Confira o SHA-256 da **Faixa 1 japonesa** na tabela acima. Separe uma nova pasta para o jogo traduzido. Copie o CUE original e os BINs das faixas 2 e 3 para ela.
+2. Com o `xdelta3` disponível no terminal, aplique o patch diretamente à Faixa 1 japonesa. Ajuste os caminhos para os arquivos no seu computador. Grave o resultado em um arquivo novo.
+
+   ```sh
+   xdelta3 -d -s "Bakusou Dekotora Densetsu - Otoko Ippiki Yume Kaidou (Japan) (Track 1).bin" "Operation_Phoenix_PTBR_1.0_Track01.xdelta" "PT-BR/Operation Phoenix PT-BR 1.0 (Track 1).bin"
+   ```
+
+3. No CUE copiado, altere somente o nome entre aspas no primeiro `FILE` para `Operation Phoenix PT-BR 1.0 (Track 1).bin`. Conserve os nomes das faixas 2 e 3 e todos os índices e tipos de faixa do CUE.
+4. Confira os SHA-256 dos BINs na seção [Confira o resultado](#confira-o-resultado) e abra o CUE copiado.
+
+O xdelta produz a mesma Faixa 1 da versão 1.0, com as legendas da abertura e do encerramento já incluídas. Este método usa apenas o xdelta3. As faixas de áudio são as do disco japonês.
+
+## Instalação com o ZIP
 
 ## Prepare as ferramentas
 
@@ -50,7 +72,7 @@ Para automação, o programa também aceita `--cue "origem.cue" --jpsxdec "jpsxd
 
 ## Confira o resultado
 
-Aguarde a mensagem de verificação concluída. Abra **Bakusou Dekotora - Operation Phoenix PT-BR 1.0.cue**. Mantenha os três novos BINs juntos. As duas faixas de áudio são cópias idênticas das originais.
+Com o ZIP, aguarde a mensagem de verificação concluída e abra **Bakusou Dekotora - Operation Phoenix PT-BR 1.0.cue**. Com o xdelta, abra a cópia do CUE ajustada na instalação manual. Mantenha as três faixas junto do CUE. As duas faixas de áudio são idênticas às originais.
 
 | Arquivo | Bytes | SHA-256 da edição brasileira |
 |---|---:|---|
@@ -59,7 +81,7 @@ Aguarde a mensagem de verificação concluída. Abra **Bakusou Dekotora - Operat
 | Faixa 3 | 52148544 | `22375bc58b670e393946a575de2e2164047ac78378e718eeedb6bd061543d369` |
 | CUE gerado | 391 | `4cee0dff3092b50890bebb394915ed9f3d8135a62541b02be4815c8ce43adaf4` |
 
-No Linux, confira com `sha256sum *.bin`. No PowerShell, use `Get-FileHash *.bin -Algorithm SHA256`. Em caso de falha, confira a origem, o JAR e o espaço livre. Consulte `montagem.log` se disponível e tente de novo em outra pasta nova. O log pode conter caminhos pessoais.
+No Linux, confira com `sha256sum *.bin`. No PowerShell, use `Get-FileHash *.bin -Algorithm SHA256`. Em caso de falha, confira a origem e o espaço livre e tente de novo em outra pasta. Se usou o montador, confira também o JAR e consulte `montagem.log`, se disponível. O log pode conter caminhos pessoais.
 
 Inicie o jogo do zero. Use o menu do próprio jogo para carregar uma gravação do cartão. Estados instantâneos do emulador podem conservar dados antigos.
 
