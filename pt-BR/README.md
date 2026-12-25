@@ -43,7 +43,7 @@ O Operation Phoenix traz duas traduções independentes do original japonês **S
 | Filmes | Legendas na abertura e no encerramento. Vozes, músicas e efeitos originais. |
 | Em japonês | Quatro nomes de caminhões, dois de motoristas e parte da arte e das marcas originais |
 | Preservação | Executável, código dos módulos, mecânicas e dificuldade originais. Créditos corridos ajustados ao português. |
-| Testes | Cris testou a tradução. As três placas de velocidade foram conferidas em DuckStation e PCSX-ReARMed. Montagem testada no Linux. |
+| Testes | A tradução foi testada em sessões de jogo com participação humana. As três placas de velocidade foram conferidas em DuckStation e PCSX-ReARMed. Montagem testada no Linux. |
 | Limites | Algumas ramificações foram conferidas apenas nos dados. O contraste varia nas fotos claras do terceiro episódio. Sem validação em PlayStation físico ou MiSTer. |
 | RetroAchievements | O identificador local coincide com o original. O serviço e o desbloqueio de conquistas não foram testados. |
 
@@ -56,7 +56,7 @@ Consulte os [limites conhecidos](KNOWN_ISSUES.md) e os [resultados dos testes](R
 
 ## Instalação
 
-Extraia o ZIP em português e siga o [guia para as três faixas](INSTALL.md). O montador lê o CUE japonês, aplica o patch, recria as legendas localmente e verifica os arquivos. Abra o novo CUE e mantenha os três BINs na mesma pasta. Faça uma cópia do cartão de memória antes de jogar.
+Extraia o ZIP em português e siga o [guia para as três faixas](INSTALL.md). O montador lê o CUE japonês, aplica o patch, recria as legendas localmente e verifica os arquivos. Como alternativa, aplique o [patch xdelta3 independente](https://github.com/Crisito87/operation-phoenix/releases/download/ptbr-v1.0.0/Operation_Phoenix_PTBR_1.0_Track01.xdelta) seguindo as [instruções e os hashes para aplicação manual](INSTALL.md#alternativa-manual-com-xdelta3). O patch inclui as legendas dos dois filmes. Abra o novo CUE e mantenha os três BINs na mesma pasta. Faça uma cópia do cartão de memória antes de jogar.
 
 SHA-256 da faixa 1 completa em português
 
@@ -64,11 +64,13 @@ SHA-256 da faixa 1 completa em português
 
 ## Assistência de IA
 
-**Cris** dirigiu a localização, fez as escolhas editoriais e testou o jogo. As duas edições usaram ampla assistência de IA. A tradução brasileira partiu do japonês e consultou a edição inglesa como referência secundária.
+As duas edições usaram ampla assistência de IA sob direção humana. A tradução brasileira partiu do japonês e consultou a edição inglesa como referência secundária.
 
 **Íris (ChatGPT / OpenAI)** ajudou no planejamento, na estratégia e na coordenação dos testes. **Claude (Anthropic)** auxiliou na tradução, engenharia reversa, implementação e verificação automatizada. **OpenAI Codex** contribuiu com engenharia, integração, localização gráfica, testes em emuladores e preparação do lançamento. Não houve revisão independente de todas as falas por um tradutor humano de japonês.
 
 ## Créditos e licenças
+
+**Cris — Líder do projeto e diretor de localização**
 
 [Créditos](CREDITS.md) · [Licenças](LICENSES.md) · [Avisos de terceiros](THIRD_PARTY_NOTICES.md) · [Histórico](CHANGELOG.md) · [Notas da versão](RELEASE_NOTES.md)
 

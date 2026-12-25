@@ -57,7 +57,7 @@ Operation Phoenix brings the game to English and Brazilian Portuguese. Both tran
 | Films | Opening captions and role labels on 28 ending cards. Staff names stay in Japanese. | Portuguese opening and ending captions. Original names and branding remain. |
 | Retained | Painted art, headboards, some vehicle names and Japanese character grids | Four truck names, two driver names with uncertain readings and Japanese artwork |
 | Preservation | Original audio and executable. Five overlay bytes adjust labels. | Original audio, executable and overlay code. Remapped scrolling credits. |
-| Tested | Cris played and approved the build. Assisted runs reached all three campaign endings and the Conquest finale in emulator testing. | Cris playtested the translation. The final speed badges were checked in both emulators. |
+| Tested | Human playtesting and release acceptance were completed. Assisted runs reached all three campaign endings and the Conquest finale in emulator testing. | Human playtesting was completed. The final speed badges were checked in both emulators. |
 | Limits | [Unseen branches, display details and save limits](KNOWN_ISSUES.md) | [Branch coverage, photo contrast and save limits](pt-BR/KNOWN_ISSUES.md) |
 
 Both editions were tested in DuckStation and PCSX-ReARMed. Neither has physical PlayStation or MiSTer validation. The RetroAchievements identification hash matches the Japanese disc in both editions. Online recognition and achievement unlocks remain untested.
@@ -79,17 +79,19 @@ Use the Japanese Redump three-track layout, one CUE and three BINs. Match the or
 
 **English.** Follow the [complete build guide](INSTALL.md#a-complete-build) for both films, or the [core-only instructions](INSTALL.md#b-core-patch-only-any-bps-patcher) for Japanese films. [English verification hashes](INSTALL.md) cover both results.
 
-**Brazilian Portuguese.** Use the builder in the [Portuguese ZIP](https://github.com/Crisito87/operation-phoenix/releases/download/ptbr-v1.0.0/Operation_Phoenix_PT-BR_1.0.zip) with the intact Japanese tracks. The [Portuguese guide and hashes](pt-BR/INSTALL.md) cover the complete installation.
+**Brazilian Portuguese.** Use the builder in the [Portuguese ZIP](https://github.com/Crisito87/operation-phoenix/releases/download/ptbr-v1.0.0/Operation_Phoenix_PT-BR_1.0.zip) with the intact Japanese tracks. The [standalone xdelta3 patch](https://github.com/Crisito87/operation-phoenix/releases/download/ptbr-v1.0.0/Operation_Phoenix_PTBR_1.0_Track01.xdelta) is an alternative for the complete edition, including both films. See the [manual instructions and hashes](pt-BR/INSTALL.md#alternativa-manual-com-xdelta3).
 
 Open the new CUE and keep its BINs together. Back up memory cards before loading a save.
 
 ## AI assistance
 
-**Cris** directed localization, made editorial decisions and playtested the project. Both editions used extensive AI assistance. **Íris (ChatGPT / OpenAI)** supported planning, strategy and QA coordination. **Claude (Anthropic)** assisted with translation, reverse engineering, implementation and automated checks. OpenAI models also assisted earlier editorial review.
+Both editions used extensive AI assistance under human direction. **Íris (ChatGPT / OpenAI)** supported planning, strategy and QA coordination. **Claude (Anthropic)** assisted with translation, reverse engineering, implementation and automated checks. OpenAI models also assisted earlier editorial review.
 
 Brazilian Portuguese was translated directly from Japanese, with English as a secondary reference. **OpenAI Codex** contributed engineering, integration, graphical localization, emulator checks and release preparation for the Brazilian edition. Neither script has had a complete independent review by a human Japanese translator.
 
 ## Credits and licence
+
+**Cris — Project Lead & Localization Director**
 
 - English · [Credits](CREDITS.md) · [Licences](LICENSES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Changelog](CHANGELOG.md) · [Release notes](RELEASE_NOTES.md)
 - Português Brasileiro · [Créditos](pt-BR/CREDITS.md) · [Licenças](pt-BR/LICENSES.md) · [Avisos](pt-BR/THIRD_PARTY_NOTICES.md) · [Histórico](pt-BR/CHANGELOG.md) · [Notas](pt-BR/RELEASE_NOTES.md)
